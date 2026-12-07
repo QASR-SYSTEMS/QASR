@@ -16,3 +16,44 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 .logo-wall{grid-template-columns:repeat(2,1fr)}
+
+/* ---- Qasr logo, bigger buttons, demo + client sections ---- */
+.brand-logo{display:block;width:38px;height:38px;border-radius:10px}
+.footer-brand .brand-logo{width:30px;height:30px;border-radius:8px}
+.brand-calligraphy{display:none}
+.main-nav{font-size:14px}
+.nav-cta{padding:12px 18px;font-size:14px}
+.button{min-height:56px;padding:0 26px;gap:14px;font-size:15px;border-radius:6px}
+.button .icon{width:18px}
+.button-outline{color:var(--navy);background:#fff;border:1.5px solid var(--navy)}
+.button-outline:hover{background:#f6f8fa}
+.button-outline span{color:var(--gold);font-size:17px}
+.hero-actions{flex-wrap:wrap;gap:14px}
+.text-link{font-size:14px}
+.demo-button{margin-top:14px;min-height:48px;font-size:14px}
+.result span{font-size:11px}
+.result strong{font-size:12px}
+.mock-cta{display:inline-block;margin-top:11px;padding:7px 10px;border-radius:2px;background:#445f4a;color:#fff;font-size:7px}
+.mock-cta span{color:#e3bf78;margin-left:8px}
+.client-wall{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.client-card{margin:0;padding:26px 24px 22px;border:1px solid var(--line);border-radius:8px;background:#fff;box-shadow:0 10px 30px #1b33420a;display:flex;flex-direction:column;gap:18px}
+.client-card img{display:block;width:100%;max-width:300px;height:auto;max-height:58px;object-fit:contain;object-position:left center}
+.client-card figcaption strong{display:block;color:var(--navy);font-size:14px}
+.client-card figcaption span{display:block;margin-top:4px;color:#7e8a99;font-size:12px}
+.client-card figcaption span a{color:#a7834b;text-decoration:underline;text-underline-offset:2px}
+.client-card figcaption em{display:block;margin-top:8px;color:#a2804c;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.4px}
+.client-copy p{font-size:13px}
+.contact-copy p{font-size:13px}
+.email-app{display:inline-block;margin-top:8px;color:#acbac8;font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.whatsapp-button{padding:14px 18px;font-size:14px;gap:11px}
+.whatsapp-button>.icon{width:20px}
+.footer-inner>a:nth-of-type(2){font-size:13px}
+@media(max-width:640px){
+  .button{min-height:52px;font-size:15px;width:100%}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .demo-button{width:auto}
+  .client-wall{grid-template-columns:1fr}
+  .whatsapp-button{font-size:14px;width:100%;justify-content:center}
+  .result span{font-size:10px}
+  .main-nav{font-size:15px}
+}

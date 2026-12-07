@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" role="img" aria-label="Qasr Systems">
+  <rect width="64" height="64" rx="15" fill="#142943"/>
+  <path d="M17 51V31.5C17 23.5 23.6 17.6 32 11.5C40.4 17.6 47 23.5 47 31.5V51" fill="none" stroke="#c99d54" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M25.5 51V36.5C25.5 32.6 28.4 29.6 32 27.2C35.6 29.6 38.5 32.6 38.5 36.5V51Z" fill="#c99d54" opacity=".9"/>
+  <path d="M12.5 51.5H51.5" stroke="#c99d54" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="6.8" r="2.4" fill="#ead8b8"/>
+  <text x="78" y="41" font-family="Manrope, Inter, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-1.5" fill="#142943">qasr<tspan fill="#c99d54">.</tspan></text>
+  <text x="80" y="57" font-family="Manrope, Inter, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3.2" fill="#8a6a36">SYSTEMS</text>
+</svg>
