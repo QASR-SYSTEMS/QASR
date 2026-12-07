@@ -14,3 +14,5 @@
 @media(max-width:640px){.services{padding-block:61px 65px}.service-grid{grid-template-columns:1fr 1fr}.service-card{min-height:204px;padding:17px 15px 21px;border-bottom:1px solid var(--line)}.service-card:nth-child(odd){border-left:1px solid var(--line)}.service-card:nth-child(even){border-right:1px solid var(--line)}.service-card:nth-last-child(-n+2){border-bottom:0}.service-card h3{font-size:12px;margin-top:15px}.service-card p{font-size:9px}.service-number{top:17px;right:13px}.service-rule{left:15px}.brand-calligraphy{font-size:29px}.brand-name{font-size:20px}.footer-brand .brand-calligraphy{font-size:25px}}
 /* Respect reduced-motion preferences. */
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+.logo-wall{grid-template-columns:repeat(2,1fr)}
