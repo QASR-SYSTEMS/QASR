@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" role="img" aria-label="Qasr Systems">
-  <rect width="64" height="64" rx="15" fill="#142943"/>
-  <path d="M17 51V31.5C17 23.5 23.6 17.6 32 11.5C40.4 17.6 47 23.5 47 31.5V51" fill="none" stroke="#c99d54" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M25.5 51V36.5C25.5 32.6 28.4 29.6 32 27.2C35.6 29.6 38.5 32.6 38.5 36.5V51Z" fill="#c99d54" opacity=".9"/>
-  <path d="M12.5 51.5H51.5" stroke="#c99d54" stroke-width="3.2" stroke-linecap="round"/>
-  <circle cx="32" cy="6.8" r="2.4" fill="#ead8b8"/>
-  <text x="78" y="41" font-family="Manrope, Inter, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-1.5" fill="#142943">qasr<tspan fill="#c99d54">.</tspan></text>
-  <text x="80" y="57" font-family="Manrope, Inter, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3.2" fill="#8a6a36">SYSTEMS</text>
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2fff"/><stop offset=".55" stop-color="#5b3dff"/><stop offset="1" stop-color="#00c8ff"/></linearGradient>
+    <radialGradient id="shA" cx=".25" cy=".15" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bgA)"/>
+  <rect width="64" height="64" rx="16" fill="url(#shA)"/>
+  <path d="M19 47V29.5C19 22.4 24.7 16.8 32 12C39.3 16.8 45 22.4 45 29.5V40.5C45 44.1 42.1 47 38.5 47Z" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M38.5 40.5L50 52" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="51.5" cy="53.5" r="3.6" fill="#ffd166"/>
+
+  <text x="78" y="41" font-family="Inter, Manrope, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="-1.5" fill="#0a1033">qasr<tspan fill="#ffb938">.</tspan></text>
+  <text x="80" y="57" font-family="Inter, Manrope, Arial, sans-serif" font-weight="700" font-size="9.5" letter-spacing="3.2" fill="#5b3dff">SYSTEMS</text>
 </svg>
